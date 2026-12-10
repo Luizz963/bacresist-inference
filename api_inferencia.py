@@ -114,7 +114,7 @@ def predict(request: PredictionRequest, x_internal_key: Optional[str] = Header(N
         X_sparse_raw = sparse.csr_matrix((data, (rows, cols)), shape=(1, N_FEATURES))
         X_selected = selector.transform(X_sparse_raw)
 
-        ml_probability = float(round(model.predict_proba(X_selected)[0][1], 4))
+        ml_probability = round(float(model.predict_proba(X_selected)[0][1]), 4)
         gene_result = detect_known_gene(dna_clean)
 
         confidence_level = calculate_confidence(
