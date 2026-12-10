@@ -5,7 +5,7 @@ Python/FastAPI service that receives a bacterial genome and returns two signals 
 1. **Known-gene detection** with [AMRFinderPlus](https://github.com/ncbi/amr) (NCBI). Deterministic: it finds acquired resistance genes such as KPC, NDM and OXA-48.
 2. **ML pattern signal** from an XGBoost classifier trained on genome k-mer sketches.
 
-It is called internally by the [Surveillance API](https://github.com/Luizz963/predictability) (Java/Spring Boot), which aggregates results per hospital unit. This service is not meant to be exposed to the internet.
+It is called internally by the [Surveillance API](https://github.com/Luizz963/bacresist-api) (Java/Spring Boot), which aggregates results per hospital unit. This service is not meant to be exposed to the internet.
 
 > **Scope note:** research and portfolio project. Not a certified medical device, and not intended to guide individual patient treatment.
 
@@ -75,7 +75,7 @@ That is why the ML probability is treated as a supporting signal combined with g
 
 ### With the Surveillance API (recommended)
 
-In `predictability/project/docker-compose.yml`, build this service straight from GitHub:
+In `bacresist-api/project/docker-compose.yml`, build this service straight from GitHub:
 
 ```yaml
 python-ai:

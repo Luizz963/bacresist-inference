@@ -18,7 +18,7 @@ In scope:
 
 Out of scope:
 
-- The Java Surveillance API ([predictability](https://github.com/Luizz963/predictability)), which has its own repository
+- The Java Surveillance API ([bacresist-api](https://github.com/Luizz963/bacresist-api)), which has its own repository
 - Third-party tools and libraries (AMRFinderPlus, XGBoost, FastAPI and others). Report those to their maintainers.
 
 ## Notes for people running this service
